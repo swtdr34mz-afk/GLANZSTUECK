@@ -1,8 +1,9 @@
 # Changes
 
 ## Unreleased
+<!-- no-announce -->
 - The first version of GLANZSTUECK, an exciter [major]
-- New harmonics for warmth, presence and air, a diamond that sparkles the more you add
-- Every band is measured against its own level: quiet parts shine as much as loud ones
-- The original signal itself is never changed
+- Warmth, presence and air without distortion or hiss: it lifts the detail that is there already, most where it is quiet
+- A few new harmonics on top, made tone by tone, so a chord stays a chord
+- A diamond that sparkles the more you add
 - PRO shows every control; three SIGNATURE sounds to learn from

@@ -1,6 +1,6 @@
 # GLANZSTUECK
 
-An exciter: new harmonics for warmth, presence and air.
+An exciter that stays clean: warmth, presence and air without distortion or hiss.
 
 Part of the D4WN COLLECTION: twenty effects made for D4WN, each one also on its own in any DAW.
 
